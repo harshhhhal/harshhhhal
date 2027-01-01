@@ -15,8 +15,8 @@ Outside college, I'm usually editing videos, creating content or building someth
 | Project | What it does |
 |---|---|
 | [LoopFlow](https://loopfloww.vercel.app/) | Share text, links and files between devices through temporary rooms. |
+| [Substone](https://substone.vercel.app/) | AI-powered tool to automatically generate subtitles |
 | [PlayPulse](https://playpulse-pearl.vercel.app/admin) | Turn YouTube playlists into trackable courses. |
-| [FinalArcc](https://finalarcc.vercel.app/) | A personal web project. |
 | [OpenFrame](https://oppenframe.vercel.app/) | Share text, links, files and videos through temporary pages. |
 | [SonicOverlay](https://github.com/harshhhhal) | A click-through audio visualizer for Spotify Web Player. |
 
@@ -34,4 +34,4 @@ I'm a video editor and digital content creator under **[Harsx](https://harsx.ver
 
 ---
 
-*Always learning, building and figuring things out.*
+
